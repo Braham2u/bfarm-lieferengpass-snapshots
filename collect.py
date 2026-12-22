@@ -15,7 +15,7 @@ from datetime import datetime, timezone
 URL = "https://anwendungen.pharmnet-bund.de/lieferengpassmeldungen/public/csv"
 DATA_DIR = "data"
 MANIFEST = "manifest.csv"
-UA = "thesis-data-collector/1.0 (academic research; contact: YOUR@EMAIL)"
+UA = "thesis-data-collector/1.0 (academic research; contact: borborjra@gmail.com)"
 
 
 def main():
